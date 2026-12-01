@@ -1,0 +1,35 @@
+{
+  "request": {
+    "items": [
+      {
+        "sku": "a",
+        "on_hand": 15,
+        "on_order": 5,
+        "target": 31,
+        "pack": 6,
+        "minimum_cases": 3
+      },
+      {
+        "sku": "b",
+        "on_hand": 5,
+        "on_order": 4,
+        "target": 8,
+        "pack": 5,
+        "minimum_cases": 2
+      }
+    ]
+  },
+  "result": {
+    "orders": [
+      {
+        "sku": "a",
+        "cases": 3,
+        "units": 18,
+        "above_target": 7
+      }
+    ],
+    "already_covered": [
+      "b"
+    ]
+  }
+}
